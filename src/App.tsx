@@ -6,7 +6,6 @@ import {
   Github,
   Globe,
   Layers,
-  Mail,
   Plus,
   Search,
   Sparkles,
@@ -284,15 +283,6 @@ export function App() {
 
               <div className="flex flex-col gap-3 sm:col-span-5 sm:items-end">
                 <div className="flex flex-wrap gap-2.5 sm:justify-end">
-                  {profile.email && (
-                    <a
-                      href={`mailto:${profile.email}`}
-                      className="comic-btn font-display inline-flex items-center gap-2 rounded-xl bg-[#FF6B6B] px-5 py-3 text-sm font-bold text-white"
-                    >
-                      <Mail className="h-4 w-4" />
-                      <span>Send Email</span>
-                    </a>
-                  )}
                   {profile.github && (
                     <a
                       href={profile.github}
