@@ -1,0 +1,98 @@
+[
+  {
+    "id": "cliporacle",
+    "title": "ClipOracle",
+    "tagline": "Multi-Agent film & TV companion with hybrid subtitle search, live global discovery, and an always-on-top watch window",
+    "description": "An end-to-end Multi-Agent RAG assistant for movie and TV lovers. ClipOracle locates exact HH:MM:SS timestamps from fuzzy bilingual quotes using BM25 + Qdrant + RRF hybrid search, discovers global films and series via TMDB, learns new subtitles on demand through OpenSubtitles, visualizes complex plot timelines with Mermaid diagrams, and pops out an always-on-top Document PiP Watch Companion for spoiler-safe scene Q&A and timestamped watch notes.",
+    "category": "AI Web App",
+    "year": "2026",
+    "role": "Design & Engineering",
+    "techStack": [
+      "Python",
+      "LangGraph",
+      "Qdrant",
+      "FastEmbed",
+      "FlashRank",
+      "Gemini API",
+      "Streamlit",
+      "SQLite",
+      "Langfuse"
+    ],
+    "coverImage": "/uploads/cliporacle.png",
+    "screenshots": [
+      "/uploads/cliporacle.png"
+    ],
+    "liveUrl": "https://cliporacle.streamlit.app",
+    "repoUrl": "https://github.com/joeaa223/ClipOracle",
+    "highlights": [
+      "Hybrid BM25 + Qdrant + RRF retrieval with LLM query rewrite achieves 100% Top-3 subtitle lookup accuracy on the 20-case eval set (up from 95% single-path)",
+      "On-demand OpenSubtitles ingestion chunks, embeds, and upserts new .srt files live into Qdrant and BM25",
+      "Always-on-top Document PiP Watch Companion with unified H:MM progress bar, persistent SQLite chat/watch history, and .txt note export",
+      "LangGraph Multi-Agent router with automated Mermaid timeline/relationship rendering and full Langfuse trace observability"
+    ]
+  },
+  {
+    "id": "vr-learning-system-hardware-education",
+    "title": "VR Learning System for Hardware Education",
+    "tagline": "Immersive Meta Quest 3 system for learning computer hardware assembly through hands-on practice",
+    "description": "An immersive VR learning system built for Meta Quest 3 that teaches modern computer hardware assembly. Students use hand controllers to grab, place and install components such as the CPU, RAM, GPU, motherboard and power cable into a virtual PC. Real-time slot validation, guided onboarding, a timed Challenge Mode with component quizzes, and per-student accounts with saved records let a shared headset support about ten learners.",
+    "category": "Immersive Education",
+    "year": "2026",
+    "role": "Developer (Onboarding, Mode Selection, Maintenance Mode, Challenge Mode extensions)",
+    "techStack": [
+      "Unity 6",
+      "C#",
+      "Universal Render Pipeline",
+      "Meta XR Interaction SDK",
+      "Meta Quest 3",
+      "Blender",
+      "JSON local storage"
+    ],
+    "coverImage": "/uploads/VR.png",
+    "screenshots": [
+      "/uploads/VR.png"
+    ],
+    "liveUrl": "",
+    "repoUrl": "https://github.com/joeaa223/VR-PC-Assembly-Learning-System.git",
+    "videoUrl": "/uploads/whole process.mp4",
+    "highlights": [
+      "Ray-based grabbing and snap-to-slot assembly of CPU, RAM, GPU, motherboard and a soft power cable, with green/red slot feedback for correct and incorrect parts",
+      "Timed Challenge Mode with a live step checklist, one-attempt multiple-choice quizzes per component, scoring, and saved results",
+      "Per-student registration and login with a custom in-VR keyboard, plus a record viewer opened with the controller A button",
+      "Live PC specification display (for example RAM capacity updates as sticks are installed) and component information panels"
+    ],
+    "featured": true
+  },
+  {
+    "id": "aiyowaste",
+    "title": "AiyoWaste",
+    "tagline": "A full-stack web app to reduce household food waste and streamline food donations",
+    "description": "A sustainable household food management platform that helps users track food inventory and expiry dates, receive automated expiry and meal reminders, plan weekly meals with Gemini AI recipe suggestions, donate surplus food to local food banks, and visualize their waste-reduction impact through interactive analytics.",
+    "category": "Web App",
+    "year": "2025",
+    "role": "Full-Stack Developer",
+    "techStack": [
+      "Vue 3",
+      "Vue Router",
+      "Vite",
+      "Express",
+      "MongoDB",
+      "Google Gemini AI",
+      "Nodemailer"
+    ],
+    "coverImage": "/uploads/AiyoWaste.png",
+    "screenshots": [
+      "/uploads/AiyoWaste.png"
+    ],
+    "liveUrl": "https://aiyowaste.ai.studio/",
+    "repoUrl": "https://github.com",
+    "highlights": [
+      "Food inventory & 4-day expiry tracking with multi-source food image generation (Unsplash, Picsum, SVG fallback)",
+      "AI-powered weekly meal planner using Gemini 2.5 Flash with automatic ingredient reservation and recipe storage",
+      "Community donation workflow supporting pickup scheduling, bulk donation records, and an 8-hour cancellation window",
+      "Automated notification center for upcoming expirations and scheduled meal preparation reminders",
+      "Interactive analytics dashboard featuring impact donut charts, category success rates, and time-series trends"
+    ],
+    "featured": false
+  }
+]
